@@ -21,6 +21,13 @@ Utilizo este espaço para compartilhar projetos, desenvolver minhas habilidades 
 - Blender
 - Git e GitHub
 
+- ## 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,java,cs,blender,git,github,vscode" />
+</p>
+
+
 ## 📂 Projetos
 
 Aqui você encontrará projetos acadêmicos, experimentos pessoais e aplicações desenvolvidas durante meus estudos.
