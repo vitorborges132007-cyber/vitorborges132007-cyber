@@ -15,14 +15,6 @@ Utilizo este espaço para compartilhar projetos, desenvolver minhas habilidades 
 
 ## 🛠️ Tecnologias e ferramentas
 
-- C++
-- Java
-- C#
-- Blender
-- Git e GitHub
-
-- ## 🛠️ Tecnologias e ferramentas
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,java,cs,blender,git,github,vscode" />
 </p>
