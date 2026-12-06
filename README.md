@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá! Eu sou Vitor Borges 👋
 
-<!--
-**vitorborges132007-cyber/vitorborges132007-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de tecnologia e entusiasta da área de desenvolvimento.
 
-Here are some ideas to get you started:
+Tenho interesse em diferentes áreas da tecnologia, especialmente programação, estruturas de dados, desenvolvimento de jogos e modelagem 3D.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Utilizo este espaço para compartilhar projetos, desenvolver minhas habilidades e documentar minha evolução como desenvolvedor.
+
+## 💻 Áreas de interesse
+
+- **Programação:** desenvolvimento de aplicações e resolução de problemas.
+- **Estruturas de Dados:** algoritmos, árvores e otimização.
+- **Desenvolvimento de Jogos:** lógica, mecânicas e criação de ambientes.
+- **Modelagem 3D:** criação de personagens, objetos e cenários.
+
+## 🛠️ Tecnologias e ferramentas
+
+- C++
+- Java
+- C#
+- Blender
+- Git e GitHub
+
+## 📂 Projetos
+
+Aqui você encontrará projetos acadêmicos, experimentos pessoais e aplicações desenvolvidas durante meus estudos.
+
+## 📫 Contato
+
+- GitHub: [@vitorborges132007-cyber](https://github.com/vitorborges132007-cyber)
