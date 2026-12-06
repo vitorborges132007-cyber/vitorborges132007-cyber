@@ -31,6 +31,6 @@ Aqui você encontrará projetos acadêmicos, experimentos pessoais e aplicaçõe
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=vitorborges132007-cyber&show_icons=true&theme=tokyonight&include_all_commits=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitorborges132007-cyber&layout=compact&theme=tokyonight" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=vitorborges132007-cyber&show_icons=true&theme=tokyonight&include_all_commits=true" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vitorborges132007-cyber&layout=compact&theme=tokyonight" />
 </p>
